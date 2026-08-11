@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DEPT.HUB — Department File Space</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="grid"></div>
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="brand">
+        <div class="brand-icon">D</div>
+
+        <div>
+            <div class="brand-name">DEPT<span>.HUB</span></div>
+            <div class="brand-sub">ACADEMIC FILE SPACE</div>
+        </div>
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#files">Files</a>
+        <a href="#upload">Upload</a>
+    </div>
+
+    <div class="online">
+        <span></span>
+        SYSTEM ONLINE
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-left">
+
+        <div class="badge">
+            <span>✦</span>
+            DEPARTMENT DIGITAL SPACE
+        </div>
+
+        <h1>
+            SATHISH TAMIL 
+            <strong>department</strong>
+            needs FILE SHARE.
+        </h1>
+
+        <p class="hero-text">
+            One creative space to upload, organize and download
+            academic files. Built for students, staff and your entire department.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#upload" class="primary-btn">
+                <span>＋</span>
+                Upload a File
+            </a>
+
+            <a href="#files" class="secondary-btn">
+                Explore Files
+                <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="mini-stats">
+
+            <div>
+                <strong id="fileCount">12</strong>
+                <span>FILES</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div>
+                <strong>24/7</strong>
+                <span>ACCESS</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div>
+                <strong>100%</strong>
+                <span>SHARED</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO CARD -->
+
+    <div class="hero-right">
+
+        <div class="floating-card card-one">
+            <span>PDF</span>
+            <div>
+                <strong>Semester Notes</strong>
+                <small>2.4 MB</small>
+            </div>
+        </div>
+
+        <div class="main-folder">
+
+            <div class="folder-top">
+                <span>DEPARTMENT</span>
+                <span class="three">•••</span>
+            </div>
+
+            <div class="folder-icon">◈</div>
+
+            <h3>Shared Space</h3>
+
+            <p>
+                Your department's files,
+                all in one place.
+            </p>
+
+            <div class="folder-bottom">
+                <div class="avatars">
+                    <i>SK</i>
+                    <i>AR</i>
+                    <i>VK</i>
+                    <i>+9</i>
+                </div>
+
+                <span>12 MEMBERS</span>
+            </div>
+
+        </div>
+
+        <div class="floating-card card-two">
+            <div class="check">✓</div>
+            <div>
+                <strong>Upload complete</strong>
+                <small>Just now</small>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FILE SECTION -->
+
+<section class="files-section" id="files">
+
+    <div class="section-heading">
+
+        <div>
+            <div class="eyebrow">DEPARTMENT LIBRARY</div>
+
+            <h2>
+                Recent <span>Files</span>
+            </h2>
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search files..."
+                oninput="searchFiles()"
+            >
+        </div>
+
+    </div>
+
+
+    <div class="category-bar">
+
+        <button class="active">All Files</button>
+        <button>PDF</button>
+        <button>Documents</button>
+        <button>Presentations</button>
+        <button>Images</button>
+
+    </div>
+
+
+    <div class="file-grid" id="fileList">
+
+        <article class="file-card">
+
+            <div class="file-type pdf">PDF</div>
+
+            <div class="file-info">
+                <h3>Semester IV Notes</h3>
+                <p>Department Notes • 2.4 MB</p>
+            </div>
+
+            <button class="download" onclick="demoDownload('Semester IV Notes')">
+                ↓
+            </button>
+
+        </article>
+
+
+        <article class="file-card">
+
+            <div class="file-type doc">DOC</div>
+
+            <div class="file-info">
+                <h3>Assignment Guidelines</h3>
+                <p>Academic • 1.2 MB</p>
+            </div>
+
+            <button class="download" onclick="demoDownload('Assignment Guidelines')">
+                ↓
+            </button>
+
+        </article>
+
+
+        <article class="file-card">
+
+            <div class="file-type ppt">PPT</div>
+
+            <div class="file-info">
+                <h3>Seminar Presentation</h3>
+                <p>Presentation • 4.8 MB</p>
+            </div>
+
+            <button class="download" onclick="demoDownload('Seminar Presentation')">
+                ↓
+            </button>
+
+        </article>
+
+
+        <article class="file-card">
+
+            <div class="file-type pdf">PDF</div>
+
+            <div class="file-info">
+                <h3>Important Questions</h3>
+                <p>Exam Material • 890 KB</p>
+            </div>
+
+            <button class="download" onclick="demoDownload('Important Questions')">
+                ↓
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- UPLOAD -->
+
+<section class="upload-section" id="upload">
+
+    <div class="upload-container">
+
+        <div class="upload-title">
+
+            <div class="eyebrow">SHARE WITH EVERYONE</div>
+
+            <h2>
+                Drop your files<br>
+                <span>into the hub.</span>
+            </h2>
+
+            <p>
+                Help your classmates. Upload notes,
+                assignments, presentations and important documents.
+            </p>
+
+        </div>
+
+
+        <div
+            class="drop-zone"
+            id="dropZone"
+            onclick="document.getElementById('fileInput').click()"
+        >
+
+            <div class="upload-icon">
+                ↑
+            </div>
+
+            <h3>Drop files here</h3>
+
+            <p>
+                or <span>browse from your device</span>
+            </p>
+
+            <small>
+                PDF · DOCX · PPTX · JPG · PNG · ZIP
+            </small>
+
+            <input
+                type="file"
+                id="fileInput"
+                hidden
+                multiple
+                onchange="handleFiles(this.files)"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-brand">
+        <div class="brand-icon">D</div>
+        <strong>DEPT.HUB</strong>
+    </div>
+
+    <p>
+        A shared digital space for your department.
+    </p>
+
+    <span>
+        Built for students • 2026
+    </span>
+
+</footer>
+
+
+<!-- TOAST -->
+
+<div class="toast" id="toast">
+    <div class="toast-icon">✓</div>
+
+    <div>
+        <strong id="toastTitle">Success</strong>
+        <p id="toastText">Done</p>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
